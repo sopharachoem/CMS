@@ -1,0 +1,11 @@
+{
+    "app": {
+        "port": 3000,
+        "environment": "development"
+    },
+    "database": {
+        "host": "localhost",
+        "port": 27017,
+        "name": "cms_db"
+    }
+}
